@@ -216,7 +216,7 @@ This project is open source and available under the [MIT License](LICENSE).
 
 ## 👨‍💻 Author
 
-**Ansh Kohli** - [@anshkohli12](https://github.com/anshkohli12)
+**Gorang Sharma**
 
 ---
 
